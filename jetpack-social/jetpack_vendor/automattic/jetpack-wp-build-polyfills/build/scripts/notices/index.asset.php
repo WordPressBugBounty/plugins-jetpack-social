@@ -1,9 +1,18 @@
 <?php return array(
 	'dependencies' => array(
+		'react',
+		'react-dom',
 		'react-jsx-runtime',
+		'wp-a11y',
 		'wp-components',
+		'wp-compose',
 		'wp-data',
-		'wp-polyfill'
+		'wp-deprecated',
+		'wp-element',
+		'wp-i18n',
+		'wp-primitives',
+		'wp-private-apis',
+		'wp-theme'
 	),
-	'version' => '10a6269e1ed8abc38b4d'
+	'version' => 'd576de3bf386b9f787ed'
 );

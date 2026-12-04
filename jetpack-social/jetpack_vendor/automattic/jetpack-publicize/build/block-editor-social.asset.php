@@ -27,7 +27,6 @@
 		'wp-keycodes',
 		'wp-notices',
 		'wp-plugins',
-		'wp-polyfill',
 		'wp-preferences',
 		'wp-primitives',
 		'wp-private-apis',
@@ -35,5 +34,5 @@
 		'wp-url',
 		'wp-warning'
 	),
-	'version' => '7d3c1b5fbf693fe6359b'
+	'version' => '9dca22d5d66580914318'
 );

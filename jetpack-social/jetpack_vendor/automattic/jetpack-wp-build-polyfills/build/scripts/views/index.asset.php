@@ -3,9 +3,8 @@
 		'wp-core-data',
 		'wp-data',
 		'wp-element',
-		'wp-polyfill',
 		'wp-preferences',
 		'wp-private-apis'
 	),
-	'version' => '89bfbe6d09748cfb4264'
+	'version' => '04a84d9d6d9fe6c32b78'
 );

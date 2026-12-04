@@ -8,8 +8,7 @@
 		'wp-escape-html',
 		'wp-i18n',
 		'wp-keycodes',
-		'wp-polyfill',
 		'wp-private-apis'
 	),
-	'version' => '770ae85744a3f85b5d28'
+	'version' => 'b8a00392f6f9c1a196b9'
 );
